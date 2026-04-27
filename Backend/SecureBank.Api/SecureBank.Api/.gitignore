@@ -1,0 +1,25 @@
+﻿# --- Archivos de compilación de .NET ---
+bin/
+obj/
+
+# --- Configuraciones de Visual Studio ---
+.vs/
+*.user
+*.userosscache
+*.sln.docstates
+
+# --- Archivos de base de datos local (SQL Server Express) ---
+*.mdf
+*.ldf
+
+# --- Configuraciones de entorno (opcional) ---
+# Si usas secretos de usuario para desarrollo:
+appsettings.Development.json
+
+# --- Archivos de sistema ---
+.DS_Store
+Thumbs.db
+
+# --- Carpetas de Frontend (opcional si usas paquetes de Node) ---
+node_modules/
+dist/
